@@ -91,7 +91,7 @@ export default function Product() {
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
       {/* Brand Column */}
       <div className="space-y-4">
-        <h2 className="text-2xl font-bold tracking-tight">Kcart</h2>
+        <h2 className="text-2xl font-bold tracking-tight">GroceMate</h2>
         <p className="text-gray-400 text-sm">Empowering your shopping experience with quality products and exceptional service.</p>
         <div className="flex space-x-4">
           <a href="#" className="text-gray-400 hover:text-white transition-colors">
@@ -158,7 +158,7 @@ export default function Product() {
 
     {/* Bottom Section */}
     <div className="flex flex-col md:flex-row justify-between items-center">
-      <p className="text-gray-500 text-sm">© 2025 Kcart. All rights reserved.</p>
+      <p className="text-gray-500 text-sm">© 2025 GroceMate. All rights reserved.</p>
       <div className="flex space-x-6 mt-4 md:mt-0">
         <a href="#" className="text-gray-500 hover:text-white text-sm transition-colors">Terms</a>
         <a href="#" className="text-gray-500 hover:text-white text-sm transition-colors">Privacy</a>

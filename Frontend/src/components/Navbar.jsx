@@ -24,7 +24,7 @@ export default function Navbar() {
   return (  
     <nav className="bg-gray-800 text-white p-3 shadow-md">
       <div className="container m-auto h-15 flex justify-between items-center">
-        <div className="text-4xl font-bold">Kcart</div>
+        <div className="text-4xl font-bold">GroceMate</div>
         <div>
           <ul className="flex space-x-6 items-center">
             <li><Link to='/' className="hover:text-blue-300 transition-colors">Home</Link></li>

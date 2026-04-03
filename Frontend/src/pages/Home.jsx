@@ -93,7 +93,7 @@ export default function Home() {
         <div className="container mx-auto px-4 py-20">
           <div className="flex flex-col md:flex-row items-center">
             <div className="md:w-1/2 mb-10 md:mb-0">
-              <h1 className="text-4xl md:text-5xl font-bold mb-4">Welcome to Kcart</h1>
+              <h1 className="text-4xl md:text-5xl font-bold mb-4">Welcome to GroceMate</h1>
               <p className="text-xl mb-8">Discover amazing products at unbeatable prices</p>
               <div className="flex space-x-4">
                 <Link to="/product" className="bg-white text-blue-600 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors">
@@ -224,7 +224,7 @@ export default function Home() {
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
       {/* Brand Column */}
       <div className="space-y-4">
-        <h2 className="text-2xl font-bold tracking-tight">Kcart</h2>
+        <h2 className="text-2xl font-bold tracking-tight">GroceMate</h2>
         <p className="text-gray-400 text-sm">Empowering your shopping experience with quality products and exceptional service.</p>
         <div className="flex space-x-4">
           <a href="#" className="text-gray-400 hover:text-white transition-colors">
@@ -291,7 +291,7 @@ export default function Home() {
 
     {/* Bottom Section */}
     <div className="flex flex-col md:flex-row justify-between items-center">
-      <p className="text-gray-500 text-sm">© 2025 Kcart. All rights reserved.</p>
+      <p className="text-gray-500 text-sm">© 2025 GroceMate. All rights reserved.</p>
       <div className="flex space-x-6 mt-4 md:mt-0">
         <a href="#" className="text-gray-500 hover:text-white text-sm transition-colors">Terms</a>
         <a href="#" className="text-gray-500 hover:text-white text-sm transition-colors">Privacy</a>
